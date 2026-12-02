@@ -1,17 +1,28 @@
 # Pitch a Game in One Line
 
-[![make.fun · u-shino-pitch-a-game-in-one-line-a0014c57](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57?utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57)
-[![rank](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/jmjuve/u-shino-pitch-a-game-in-one-line-a0014c57/rank.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57)
-[![reward](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/jmjuve/u-shino-pitch-a-game-in-one-line-a0014c57/reward.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57?utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57)
+[![make.fun](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57.svg)](https://make.fun)
+[![rank](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/rank.svg)](https://make.fun)
+[![reward](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/reward.svg)](https://make.fun)
 
-One line, 140 characters, pitching an original game idea to a publisher. This entry pitches a rhythm game where terrible singing is the weapon.
+One line. One game. One very tone-deaf kraken.
+
+## The pitch
 
 > Karaoke Kraken: sing sea shanties so badly that enemy ships surrender before you finish the chorus.
 
-## Run
+99 characters — comfortably under the 140-character cap.
+
+## How it works
+
+`main.py` composes the pitch from its three parts (title, hook, payoff),
+validates it against the 140-character cap, and writes it to `out/entry.txt`
+(or `$MAKEFUN_OUTPUT_DIR/entry.txt` when set).
 
 ```sh
-python3 main.py
+python3 main.py            # write out/entry.txt
+python3 main.py --check    # validate only, write nothing
 ```
 
-This writes `out/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` when that variable is set) containing exactly the entry line above, with no trailing newline.
+## License
+
+MIT
